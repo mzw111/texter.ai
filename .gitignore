@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.log
+
+# Model weights (too large for GitHub, downloaded by setup.py)
+final_model/
+texter_model/
+texter_model.zip
+
+# Dataset files (too large)
+wiki.train.tokens
+wiki.train.tokens.zip
+wiki.valid.tokens
+wiki.test.tokens
+
+# Temp/test files
+test_results.txt
+test_output.txt
+logs/
